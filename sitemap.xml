@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://chef-simone.github.io/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://chef-simone.github.io/img/simone.webp</image:loc></image:image>
+    <image:image><image:loc>https://chef-simone.github.io/img/queijo.webp</image:loc></image:image>
+    <image:image><image:loc>https://chef-simone.github.io/img/carneseca.webp</image:loc></image:image>
+    <image:image><image:loc>https://chef-simone.github.io/img/pimenta.webp</image:loc></image:image>
+    <image:image><image:loc>https://chef-simone.github.io/img/frango.webp</image:loc></image:image>
+    <image:image><image:loc>https://chef-simone.github.io/img/fechada.webp</image:loc></image:image>
+    <image:image><image:loc>https://chef-simone.github.io/img/paes.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://chef-simone.github.io/privacidade/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+</urlset>
